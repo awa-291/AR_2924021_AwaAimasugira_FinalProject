@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.XR.ARFoundation;
 
 public class ARObjectController : MonoBehaviour
 {
@@ -7,12 +8,12 @@ public class ARObjectController : MonoBehaviour
     public string targetTag = "ARObject";
 
     [Header("Rotation")]
-    public float rotateStep = 15f;
+    public float rotateStep = 30f;
 
     [Header("Scale")]
     public float scaleFactor = 1.15f;
-    public float minScale = 0.2f;
-    public float maxScale = 3.0f;
+    public float minScale = 0.005f;
+    public float maxScale = 0.08f;
 
     [Header("Optional Feedback")]
     public AudioSource audioSource;
@@ -25,10 +26,18 @@ public class ARObjectController : MonoBehaviour
     public void FindTargetIfNeeded()
     {
         if (targetObject != null) return;
+
         GameObject found = GameObject.FindGameObjectWithTag(targetTag);
         if (found != null)
         {
             targetObject = found.transform;
+            return;
+        }
+
+        ARTrackedImage tracked = FindFirstObjectByType<ARTrackedImage>();
+        if (tracked != null && tracked.transform.childCount > 0)
+        {
+            targetObject = tracked.transform.GetChild(0);
         }
     }
 
@@ -49,14 +58,14 @@ public class ARObjectController : MonoBehaviour
     public void RotateLeft()
     {
         if (!TargetReady()) return;
-        targetObject.Rotate(0f, -rotateStep, 0f, Space.Self);
+        targetObject.Rotate(0f, -rotateStep, 0f, Space.World);
         PlayFeedback();
     }
 
     public void RotateRight()
     {
         if (!TargetReady()) return;
-        targetObject.Rotate(0f, rotateStep, 0f, Space.Self);
+        targetObject.Rotate(0f, rotateStep, 0f, Space.World);
         PlayFeedback();
     }
 

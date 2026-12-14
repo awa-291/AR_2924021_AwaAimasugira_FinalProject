@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "D:\\AR\\AR_2924021_AwaAimasugira_FinalProject-main\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\ar\\ar_2924021_awaaimasugira_finalproject-main\\assets\\scripts\\arobjectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\arobjectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AR\\AR_2924021_AwaAimasugira_FinalProject-main\\Assets\\Scripts\\ARObjectController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\ARObjectController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -24,9 +24,9 @@
               "RelativeDocumentMoniker": "Assets\\Scripts\\ARObjectController.cs",
               "ToolTip": "D:\\AR\\AR_2924021_AwaAimasugira_FinalProject-main\\Assets\\Scripts\\ARObjectController.cs",
               "RelativeToolTip": "Assets\\Scripts\\ARObjectController.cs",
-              "ViewState": "AgIAAC0AAAAAAAAAAAAmwDgAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-21T11:51:19.706Z",
+              "WhenOpened": "2026-12-14T12:52:50.44Z",
               "EditorCaption": ""
             }
           ]
